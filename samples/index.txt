@@ -1,0 +1,39 @@
+﻿[
+  {
+    "title": "涵管堵塞",
+    "kind": "涵洞",
+    "site": "美国佛蒙特州 Winooski 河支流",
+    "category": "堵塞",
+    "url": "https://www.usgs.gov/media/images/culvert-pipe-damaged-flood-debris",
+    "doc": "case1.txt",
+    "photo": "w-small.jpg"
+  },
+  {
+    "title": "桥台冲刷",
+    "kind": "其他",
+    "site": "美国南达科他州 Battle Creek",
+    "category": "冲刷",
+    "url": "https://www.usgs.gov/media/images/scour-a-bridge",
+    "doc": "case2.txt",
+    "photo": "scour.png"
+  },
+  {
+    "title": "加里森大坝泄流",
+    "kind": "溢洪道",
+    "site": "美国北达科他州 Garrison Dam",
+    "category": "未分类",
+    "url": "https://www.usgs.gov/media/images/spillway-1",
+    "doc": "case3.txt",
+    "photo": "spillway.jpg"
+  },
+  {
+    "title": "水库大坝监测资料导读",
+    "kind": "水库",
+    "site": "中国 · 公开文件索引",
+    "category": "未分类",
+    "url": "https://www.gov.cn/gongbao/2025/issue_11926/material/gwygb202508.pdf#page=27",
+    "doc": "case4.txt",
+    "photo": null
+  }
+]
+

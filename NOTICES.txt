@@ -1,0 +1,7 @@
+﻿Local evaluation build. This archive includes source code, CPython and third-party libraries.
+Python license: runtime/LICENSE.txt. Package licenses and metadata: runtime/Lib/site-packages/*dist-info.
+PyMuPDF / MuPDF: AGPL or commercial licensing. Review redistribution and source obligations before external distribution.
+BGE-small-zh-v1.5: https://huggingface.co/BAAI/bge-small-zh-v1.5
+Quantized tokenizer and ONNX files: https://huggingface.co/Xenova/bge-small-zh-v1.5
+Public example photographs: U.S. Geological Survey. Source links and public-domain markings in samples.
+No cloud inference keys or pre-existing business records are included.
